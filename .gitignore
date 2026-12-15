@@ -1,0 +1,23 @@
+Debug/
+Release/
+build/
+thehell2.vcxproj.user
+thehell2.vNext.vcxproj.user
+thehell4.vcxproj.user
+personal.props
+.vs
+.vscode
+.idea
+cmake-build-*/
+Cheats/
+/src/thehell3.rc
+.claude
+CLAUDE.md
+# (horror) the original voice lines extracted for reference; game data, not for the repository
+voiceover/reference/
+# (horror) build side folders, release packages, the local co-op copies, per-user debugger settings
+build_next/
+coop/
+dist/
+thehorror.vcxproj.user
+
