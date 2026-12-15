@@ -8,11 +8,13 @@ The Hell team or with Blizzard Entertainment.** *The Hell 4* is theirs; you find
 
 **Status: finished, version 1.0.** No further work is planned. Do what you like with it (see *Permissions*).
 
-<img src="gif1.gif">
+<img src="press/gif1.gif">
+
 ## What is different
 
-<img src="ui2.png">
-<img src="ui1.png">
+<img src="press/ui2.png">
+<img src="press/ui1.png">
+
 **Darkness**
 - The church, the catacombs and the crypt are pitch black without a light. You carry a **lantern** and fill it at braziers
   and candles. A small meter shows the fuel left.
@@ -29,10 +31,12 @@ The Hell team or with Blizzard Entertainment.** *The Hell 4* is theirs; you find
 - Music only on the last two floors of each area. Elsewhere it is quiet (or your own ambient tracks).
 
 
-<img src="gif3.gif">
+<img src="press/gif3.gif">
+
 - **ROGUELIKE MODE**: Turn-based gameplay where the world moves only when you do. Play the game as it was originally designed before the shift to realtime!
 
-<img src="gif2.gif">
+<img src="press/gif2.gif">
+
 - Change the looks & voice of your character no matter what class you are.
 - Local co-op for 2-4 players on one PC. (experimental)
 
