@@ -8,7 +8,7 @@ The Hell team or with Blizzard Entertainment.** *The Hell 4* is theirs; you find
 
 **Status: finished, version 1.0.** No further work is planned. Do what you like with it (see *Permissions*).
 
-**Comments? Requests? Bug fixes? <a href="https://discord.com/channels/1493728394297212988/1582938137041313874/1582938137041313874">Let me know on Discord</a>.**
+**Comments? Requests? Bug fixes? <a href="https://discord.com/channels/1493728394297212988/1582939646453751908">Let me know on Discord</a>.**
 
 <img src="press/gif1.gif">
 
@@ -111,4 +111,4 @@ The author of *The Hell 4* allows derivative works under a different name, and r
 That permission covers his work only, not Blizzard's: you need your own copy of Diablo.
 
 
-**Comments? Requests? Bug fixes? <a href="https://discord.com/channels/1493728394297212988/1582938137041313874/1582938137041313874">Let me know on Discord</a>.**
+**Comments? Requests? Bug fixes? <a href="https://discord.com/channels/1493728394297212988/1582939646453751908">Let me know on Discord</a>.**
