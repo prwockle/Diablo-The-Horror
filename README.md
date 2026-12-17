@@ -1,6 +1,6 @@
 # Diablo: The Horror
 
-A fan mod that makes Diablo frightening again: a dark, slow, lonely dungeon where you carry your own light.
+A mod that makes Diablo frightening again: a dark, slow, lonely dungeon where you carry your own light. It's also the first (AFAIK) mod to re-enable Diablo's original turn-based Roguelike gameplay.
 
 It is built on the public source of *The Hell 4* (v0.774) by Mordor and team. **This project is not affiliated with the
 The Hell team or with Blizzard Entertainment.** *The Hell 4* is theirs; you find them on their
